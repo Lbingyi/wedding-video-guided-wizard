@@ -4,7 +4,7 @@
 
 一个从真实故事采集到带字幕成片的 **14 步引导式 Skill**。每次只告诉制作方当前要做什么、返回什么、谁来确认，完成后再进入下一步。
 
-[打开故事采集卡](https://aaronyi97.github.io/wedding-video-guided-wizard/) · [下载 Skill](https://github.com/aaronyi97/wedding-video-guided-wizard/releases/latest) · [完整操作说明](references/workflow.md)
+[打开故事采集卡](https://Lbingyi.github.io/wedding-video-guided-wizard/) · [下载 Skill](https://github.com/Lbingyi/wedding-video-guided-wizard/releases/latest) · [完整操作说明](references/workflow.md)
 
 采集卡沿用作者已有的五幕问卷，保留原来的问题、选项和版式。发给新人，电脑或手机填写后一键复制，通过微信等聊天方式发回；照片原图另发。卡片不要求手机号、账号或后台提交。网页本地保存文字草稿，可以清空。
 
@@ -86,6 +86,6 @@ python3 scripts/media.py doctor
 
 ## 来源与许可
 
-这是独立的新 Skill。主动引导方式参考作者的 [image-story-video-wizard](https://github.com/aaronyi97/image-story-video-wizard)，采集卡复用作者已有 `wedding-story-video-wizard` 五幕问卷，按「填写 → 复制 → 聊天回传」调整交付方式与手机适配。没有附带真实客户故事、照片或音频。
+这是独立的新 Skill。主动引导方式参考作者的 [image-story-video-wizard](https://github.com/Lbingyi/image-story-video-wizard)，采集卡复用作者已有 `wedding-story-video-wizard` 五幕问卷，按「填写 → 复制 → 聊天回传」调整交付方式与手机适配。没有附带真实客户故事、照片或音频。
 
 [MIT](LICENSE)。保留原问卷所沿用的版权声明。
