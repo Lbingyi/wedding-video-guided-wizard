@@ -14,7 +14,7 @@
 
 把这段话发给 Codex：
 
-> 请使用 skill-installer 从 https://github.com/aaronyi97/wedding-video-guided-wizard 安装 Skill。Skill 位于仓库根目录，安装名用 wedding-video-guided-wizard。安装后告诉我如何在下一轮启动。
+> 请使用 skill-installer 从 https://github.com/Lbingyi/wedding-video-guided-wizard 安装 Skill。Skill 位于仓库根目录，安装名用 wedding-video-guided-wizard。安装后告诉我如何在下一轮启动。
 
 也可将 Release ZIP 解压为 `wedding-video-guided-wizard` 文件夹，放进支持 `SKILL.md` 的工具所配置的技能目录。运行工具需具备本地文件与命令能力；不同宿主的自动发现和媒体工具支持按其实际配置核对。
 
